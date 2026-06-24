@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我是不是在假装努力？</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="page-home" class="page active">
+        <div class="home-container">
+            <div class="home-tag">32 Questions · 4 Dimensions · 1 Diagnosis</div>
+            <h1 class="home-title">你是不是也在<br>假装努力？</h1>
+            <p class="home-subtitle">32 题，从 4 个维度诊断你的努力质量<br>看清你是真在积累，还是在自我感动</p>
+            <button id="btn-start" class="home-btn">开始测试</button>
+        </div>
+    </div>
+
+    <!-- 答题页 -->
+    <div id="page-test" class="page">
+        <div class="test-header">
+            <div class="test-title">努力诊断</div>
+            <div class="test-progress">
+                <span id="progress-num">1/32</span>
+            </div>
+        </div>
+        <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        
+        <div class="test-content">
+            <div id="question-card" class="question-card">
+                <div class="question-header">
+                    <span id="question-num" class="question-num">01</span>
+                    <span class="question-hint">选择后自动进入下一题</span>
+                </div>
+                <h2 id="question-text" class="question-text"></h2>
+                <div id="options-list" class="options-list"></div>
+            </div>
+        </div>
+        
+        <button id="btn-back" class="btn-back">← 上一题</button>
+    </div>
+
+    <!-- 结果页 -->
+    <div id="page-result" class="page">
+        <div class="result-container">
+            <div id="animal-svg" class="animal-svg"></div>
+            <h1 id="animal-title" class="animal-title"></h1>
+            <p id="animal-tagline" class="animal-tagline"></p>
+            
+            <div class="score-section">
+                <h3>四维诊断</h3>
+                <div id="score-list" class="score-list"></div>
+            </div>
+            
+            <div class="insight-section">
+                <h3>总体解读</h3>
+                <p id="insight-overall" class="insight-overall"></p>
+            </div>
+            
+            <div class="detail-section">
+                <h3>分维度分析</h3>
+                <div id="insight-detail" class="insight-detail"></div>
+            </div>
+            
+            <div class="advice-section">
+                <h3>行动建议</h3>
+                <ol id="advice-list" class="advice-list"></ol>
+            </div>
+            
+            <div class="result-actions">
+                <button id="btn-retry" class="btn-retry">重新测试</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
